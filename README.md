@@ -23,4 +23,4 @@ This project was completed as part of my MIS 310 course. The objective was to de
 
 ## Course Information
 - Course: MIS 310
-- Assignment: Week 5 Individual Assignment
+- Assignment: Individual Assignment 5
